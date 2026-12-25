@@ -75,8 +75,6 @@ Another API:
 
 Talk with Aiva...
 
-![aiva2](https://github.com/parnia-alipour/ai_agent/blob/master/for%20readme/hello.gif?raw=true)
-
 ---
 
 [Data Analyst](https://github.com/parnia-alipour/ai_agent/blob/master/data_analyst.json)
